@@ -1,0 +1,1 @@
+# BRIDGE-SMART-nova-6-may-2026
